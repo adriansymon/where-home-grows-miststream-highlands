@@ -1,0 +1,260 @@
+{
+  "game": "Where Home Grows: Miststream Highlands",
+  "version": "1.0.0",
+  "build": "github-pages-split",
+  "source_html_bytes": 72357416,
+  "source_html_sha256": "b7ce5d9d92f60d46c20e97e4b5fb6c50611fc41f0e97335a95be27f17c7c7924",
+  "assets_extracted_unique": 44,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "bytes": 875,
+      "sha256": "89e0a6376497a60da9ae5135cc8a179560e42b7aa8225b25ea90bc237095a308"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1691,
+      "sha256": "f4c93a2b62ef6cd6f12508d3c66635e18a3bf016516bb60ffa043fdcc43f7c5f"
+    },
+    {
+      "path": "SAVE_BACKUP_AND_RECOVERY.md",
+      "bytes": 591,
+      "sha256": "fa4ef0196e7ded4822c7506731816875612a2d08f0e4266f300efb3469475486"
+    },
+    {
+      "path": "assets/fonts/great-vibes.woff2",
+      "bytes": 29596,
+      "sha256": "0237c8316409c1e4c267156adcc6b17a1d5573320efa45b707fe39989ac3874b"
+    },
+    {
+      "path": "assets/images/lumi-journal.webp",
+      "bytes": 48278,
+      "sha256": "b80a5af3e17b57bf610c1da6e3ddb92df683f587da078f1486834122696235c8"
+    },
+    {
+      "path": "assets/images/lumi-settings.webp",
+      "bytes": 11114,
+      "sha256": "407c99190f7444263ae831dc5bad16b85b9a619d7f1267e4c7d35d52ef7d1d47"
+    },
+    {
+      "path": "assets/images/map-keepsake.webp",
+      "bytes": 1739088,
+      "sha256": "8e344a359d9ff53e9c65891e15ce840589d751651d3c3de6f92bb0c656d436a3"
+    },
+    {
+      "path": "assets/images/opening-bg.webp",
+      "bytes": 94194,
+      "sha256": "3fa0f41d940974fa7b842928da8edc6393cd1ac356957be79dbff05e44356d21"
+    },
+    {
+      "path": "assets/images/opening-logo.png",
+      "bytes": 754094,
+      "sha256": "2cd7f5aa13360118f3b8f125d27c9b7d48eeb736add3171b2e73572d4277a14b"
+    },
+    {
+      "path": "assets/images/title-bg-dark.webp",
+      "bytes": 969354,
+      "sha256": "6f6d4a023ec3ad174a3f720c0254be8601654976daf195866ec0b97afa91dddd"
+    },
+    {
+      "path": "assets/images/title-bg-light.webp",
+      "bytes": 1111608,
+      "sha256": "bd87aed65fe76fd32f2f1cdab73a56306c16ddf24e4aa460bc2d89b6d206ee77"
+    },
+    {
+      "path": "assets/js/three.min.js",
+      "bytes": 865452,
+      "sha256": "9ff3d7a095dfd46012bbb01c48589fa0158e264d16c5a9ae262819def898df1b"
+    },
+    {
+      "path": "assets/music/autumn-1.mp3",
+      "bytes": 1011506,
+      "sha256": "3b7c0e4e6ca673315e539df0e14fde2f97d95a6016060847bcecbdb6f8752574"
+    },
+    {
+      "path": "assets/music/autumn-2.mp3",
+      "bytes": 615279,
+      "sha256": "b2aaa97fb6d5b5fa49581ca74c68c1a4cd7eb095e8a445e6de55a25847ecc96c"
+    },
+    {
+      "path": "assets/music/autumn-3.mp3",
+      "bytes": 769088,
+      "sha256": "230287ef89b5cdf3cf34cec1951e5cfd9db7c357ec1bb84a96ef0f0a48359417"
+    },
+    {
+      "path": "assets/music/cafe.mp3",
+      "bytes": 668778,
+      "sha256": "8d0d366e2eff97f806948a87daf99b61768b865b2b81d40f39f316dcdc4d71fe"
+    },
+    {
+      "path": "assets/music/festival-autumn-y1.mp3",
+      "bytes": 712246,
+      "sha256": "4e2bcbaedef4e9cbcb295af569d5987cf10431e4d6100e9d0e8aac81c1534079"
+    },
+    {
+      "path": "assets/music/festival-autumn-y2.mp3",
+      "bytes": 686751,
+      "sha256": "a963c0bddfbd8a70ed75deea1f8295aac495fce634505072a4143521b95c97fe"
+    },
+    {
+      "path": "assets/music/festival-autumn-y3.mp3",
+      "bytes": 674630,
+      "sha256": "fcca82e3ba72236a1d9a76dd319e56783a6046f7735506557291cfaa0f4526d7"
+    },
+    {
+      "path": "assets/music/festival-spring-y1.mp3",
+      "bytes": 993743,
+      "sha256": "5822594fb5c7514dfaecba795e77983ff5351e232d9ac66132a8ae8f62946e03"
+    },
+    {
+      "path": "assets/music/festival-spring-y2.mp3",
+      "bytes": 652060,
+      "sha256": "09648f75ae4f7285f165a676a30d54cbebdc45ca5cdf1e25e21792bbe3dd78f9"
+    },
+    {
+      "path": "assets/music/festival-spring-y3.mp3",
+      "bytes": 630744,
+      "sha256": "f3ffa5c53408a311ddb314735db887d86574f1c3faf6e6a648ed67cfd05da571"
+    },
+    {
+      "path": "assets/music/festival-summer-y1.mp3",
+      "bytes": 663345,
+      "sha256": "378d6364d4637e5c8ed257f8120f08b745eac6494892fa7070a301329d844ddf"
+    },
+    {
+      "path": "assets/music/festival-summer-y2.mp3",
+      "bytes": 641193,
+      "sha256": "cb62b4fc7a6a897e096d470b917e2e28a6a69a111dbb19535ac7b7ba437edc00"
+    },
+    {
+      "path": "assets/music/festival-summer-y3.mp3",
+      "bytes": 620295,
+      "sha256": "e689bd3710b71a06873b5273c31e10d096ea6eae6c460a92ba52ff229a27e78d"
+    },
+    {
+      "path": "assets/music/festival-winter-y1.mp3",
+      "bytes": 739413,
+      "sha256": "03c39e4b88c1f460aff800d5137576047fde8c1ba4cfc02c8c8dc9837e82a13c"
+    },
+    {
+      "path": "assets/music/festival-winter-y2.mp3",
+      "bytes": 712246,
+      "sha256": "b61c752736739499a1607027150785d028093da4f92b9ade0122b722bd3be82e"
+    },
+    {
+      "path": "assets/music/festival-winter-y3.mp3",
+      "bytes": 699289,
+      "sha256": "fbaa6083d6f183f0c31086c16fcdabe66782252c4a6a32e12301cd3cd72f9b8a"
+    },
+    {
+      "path": "assets/music/friendship.mp3",
+      "bytes": 603577,
+      "sha256": "9fb966299c8baa44a8873b741fb45170be32e6d680db9e2c5f8cdc4fb9ceb537"
+    },
+    {
+      "path": "assets/music/home.mp3",
+      "bytes": 699289,
+      "sha256": "120fdf1fa84a2e242a906721a70e9de9fd22a58d039fea7485bdfa8e003fa088"
+    },
+    {
+      "path": "assets/music/lumi.mp3",
+      "bytes": 732308,
+      "sha256": "f0df11d61fa96ebfe214c0233d1f4b769a5ae3c914528c0f291c80a10b5bd9e9"
+    },
+    {
+      "path": "assets/music/menu.mp3",
+      "bytes": 914853,
+      "sha256": "2feaa8df0431494668391897925489819d484f54d8ee30acf892616541fcf4a1"
+    },
+    {
+      "path": "assets/music/night.mp3",
+      "bytes": 678809,
+      "sha256": "6c903d35b4093a44bcb0d2f808cefc155392c8dfb9410ec1ca92bdd8ad2673dc"
+    },
+    {
+      "path": "assets/music/opening.mp3",
+      "bytes": 1067408,
+      "sha256": "61cb01230b746e4b52d46962f7ff16aa2e97e6371ceb30f3504f1a3d9e363222"
+    },
+    {
+      "path": "assets/music/rain.mp3",
+      "bytes": 641193,
+      "sha256": "964536daee03507697859dc2953e08340ed70fac302287c8b45c8cd1e65136df"
+    },
+    {
+      "path": "assets/music/romantic.mp3",
+      "bytes": 1097710,
+      "sha256": "712a92795563f37c1f4ff02d17350aad0e2dd3ddf733d9a64cdaa9bdbfad5b47"
+    },
+    {
+      "path": "assets/music/shop.mp3",
+      "bytes": 530852,
+      "sha256": "e6e145086603a1edacb8eb9db34973fd23114616d1b5ecee72843568b1f5683c"
+    },
+    {
+      "path": "assets/music/shrine.mp3",
+      "bytes": 699289,
+      "sha256": "611d544b940f5644abeac39a31fcde394721732817b078a711123a907016c2d7"
+    },
+    {
+      "path": "assets/music/spring-1.mp3",
+      "bytes": 800959,
+      "sha256": "d6a37d526b9fe7963f9791fabb35a7b7b428370861323b8007be0cc934261fd8"
+    },
+    {
+      "path": "assets/music/spring-2.mp3",
+      "bytes": 591874,
+      "sha256": "211635058e557f481ce444dbb1ed13c8f43d70a272ba47e0210972b40336416a"
+    },
+    {
+      "path": "assets/music/spring-3.mp3",
+      "bytes": 732308,
+      "sha256": "6c6145bc188c01605583c01aca0139161b7ce2dbeb51f5c4a866fe79ae4974c8"
+    },
+    {
+      "path": "assets/music/summer-1.mp3",
+      "bytes": 739310,
+      "sha256": "fe423d317826e0c6b50b71b37c3673429f987d34c5d199a30b889fd9b5836759"
+    },
+    {
+      "path": "assets/music/summer-2.mp3",
+      "bytes": 549660,
+      "sha256": "7f179f87329fba0217183ad741d040f134050e4cb4acb4961550e3de6478fb15"
+    },
+    {
+      "path": "assets/music/summer-3.mp3",
+      "bytes": 699289,
+      "sha256": "dcf7c48689331c8704810a716e98d8261a01aa5cd82d6c9421ac28807851765a"
+    },
+    {
+      "path": "assets/music/winter-1.mp3",
+      "bytes": 1130102,
+      "sha256": "8b3886eb4ab015f77265e8201a0b8c43277ad77b96f6cdfe319d34f290d300e4"
+    },
+    {
+      "path": "assets/music/winter-2.mp3",
+      "bytes": 641193,
+      "sha256": "0bffb5d27012a6bd8a8b778262ad4c32565acc436b9774952343b8c92f6bbe46"
+    },
+    {
+      "path": "assets/music/winter-3.mp3",
+      "bytes": 809631,
+      "sha256": "6bf999fce870ce9c7982d7bbff4e9f82237f713d622a6949b0e1d846f7df6fee"
+    },
+    {
+      "path": "index.html",
+      "bytes": 6618229,
+      "sha256": "5c8aa3baa99371cf049b2e89080714b16011a562729bffe5749c21510e7e2b1c"
+    },
+    {
+      "path": "rollback.html",
+      "bytes": 6618229,
+      "sha256": "5c8aa3baa99371cf049b2e89080714b16011a562729bffe5749c21510e7e2b1c"
+    }
+  ]
+}
